@@ -5,5 +5,5 @@
 
 ## Gamer Wiki:
 * [Getting Started](https://github.com/Kmek/MinecraftMod-boba/wiki/Getting-Started)
-* Decorative Blocks
+* [Decorative Blocks](https://github.com/Kmek/MinecraftMod-boba/wiki/Decorative-Blocks)
 * Crafting Stations
