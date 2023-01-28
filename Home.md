@@ -4,6 +4,6 @@
 * WIP
 
 ## Gamer Wiki:
-* Getting Started
+* [Getting Started](https://github.com/Kmek/MinecraftMod-boba/wiki/Getting-Started)
 * Decorative Blocks
 * Crafting Stations
