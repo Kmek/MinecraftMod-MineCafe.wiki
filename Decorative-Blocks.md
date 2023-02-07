@@ -24,3 +24,11 @@ Comes in all wood variants!
 Displays items, such as flowers, in a vase. Flowers can be arranged to the user's liking. Only one item can go in each slot, so it is meant for display rather than storage.
 
 ![image](https://user-images.githubusercontent.com/32857933/215283748-7603e2d8-bb0f-458b-b73d-520a0e432485.png) ![vase_gui](https://user-images.githubusercontent.com/32857933/215280109-18c2eb58-917e-4e23-b153-d3d73cee7c93.png)
+
+# Cash Register
+Stores 8 slots worth of items. Only accessible from the teller's side of the block.
+
+![image](https://user-images.githubusercontent.com/32857933/217119587-1c3f430b-e3e0-4b26-8352-1c6f65bc3525.png)
+
+
+
