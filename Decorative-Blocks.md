@@ -16,6 +16,10 @@ Displays 12 item stacks on a shelf that looks best when mounted on a wall.
 
 ![image](https://user-images.githubusercontent.com/32857933/215283723-662654ba-c5d7-43a3-8515-ae61419daee4.png) ![wall_shelf_gui](https://user-images.githubusercontent.com/32857933/215280105-ef669bc5-176c-4e8a-a2d6-60bf1f7f70da.png)
 
+Comes in all wood variants!
+
+![wall_shelf_variants](https://user-images.githubusercontent.com/32857933/217117460-58170604-1164-42da-acf1-2affa5c40a27.png)
+
 # Vase
 Displays items, such as flowers, in a vase. Flowers can be arranged to the user's liking. Only one item can go in each slot, so it is meant for display rather than storage.
 
