@@ -6,4 +6,4 @@
 * [Crafting Stations](https://github.com/Kmek/MinecraftMod-boba/wiki/Crafting-Stations)
 
 ## Modder Wiki:
-* WIP
+* [Developers: Tags](https://github.com/Kmek/MinecraftMod-boba/wiki/Developers:-Tags)
