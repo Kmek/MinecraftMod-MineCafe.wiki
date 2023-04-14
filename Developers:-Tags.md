@@ -1,4 +1,4 @@
-# Tags
+# Item Tags
 For compatible crafting with other mods, some common items are saved in Forge item tags. 
 This folder can be seen in `resources/data/forge/tags/items/`. In recipes for MineCafe, these tags are used instead of referring to specific items, if applicable.
 
