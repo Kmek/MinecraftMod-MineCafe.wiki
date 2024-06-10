@@ -2,13 +2,13 @@
 
 | Mod Version                                                                       | 1.19.3  |
 | :-------------------------------------------------------------------------------: | :-----: |
-| [minecafe_0.5.0]() | 🟢      |
-| [minecafe_0.4.1]() | 🟢      |
-| [minecafe_0.4.0]() | 🟢      |
-| [minecafe_0.3.0]() | 🟢      |
-| [minecafe_0.2.0]() | 🟢      |
-| [minecafe_0.1.0]() | 🟢      |
-| [bobamod_1.0]() | 🟢      |
+| [minecafe_0.5.0](https://github.com/Kmek/MinecraftMod-MineCafe/wiki/Roadmap#minecafe_050) | 🟢      |
+| [minecafe_0.4.1](https://github.com/Kmek/MinecraftMod-MineCafe/wiki/Roadmap#minecafe_041) | 🟢      |
+| [minecafe_0.4.0](https://github.com/Kmek/MinecraftMod-MineCafe/wiki/Roadmap#minecafe_040) | 🟢      |
+| [minecafe_0.3.0](https://github.com/Kmek/MinecraftMod-MineCafe/wiki/Roadmap#minecafe_030) | 🟢      |
+| [minecafe_0.2.0](https://github.com/Kmek/MinecraftMod-MineCafe/wiki/Roadmap#minecafe_020) | 🟢      |
+| [minecafe_0.1.0](https://github.com/Kmek/MinecraftMod-MineCafe/wiki/Roadmap#minecafe_010) | 🟢      |
+| [bobamod_1.0](https://github.com/Kmek/MinecraftMod-MineCafe/wiki/Roadmap#bobamod_10) | 🟢      |
 
 *Key: 🟢 = Released, 🟠 = work in progress, ✖️ = doesn't exist*
 
